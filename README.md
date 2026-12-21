@@ -53,4 +53,4 @@ This is a static Vite SPA (`dist/` output). It deploys cleanly to **Vercel**, **
 - Build command: `npm run build`
 - Output directory: `dist`
 
-*(For GitHub Pages under a subpath, configure `base` in `vite.config.ts` to match your repository name.)*
+*(For GitHub Pages under a subpath, configure `base` in `vite.config.ts` to match your repository name.)*https://sparkinglion.netlify.app/
